@@ -1,8 +1,8 @@
-document.getElementById("Brittney").addEventListener(
+document.getElementById("Danny").addEventListener(
  "click",
  () => {
-    document.getElementById('Brittney').hidden=true;
-    document.getElementById('brittneyPresents').hidden = false     
+    document.getElementById('Danny').hidden=true;
+    document.getElementById('dannyPresents').hidden = false     
  }
 )
 
